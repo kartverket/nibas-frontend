@@ -1,4 +1,4 @@
-FROM ghcr.io/kartverket/caddy:2.11.7@sha256:15940de8d97b8dd1aed594f2c86444624ee95c18c48ade41b066628f4ef87245
+FROM ghcr.io/kartverket/caddy:2.11.9@sha256:c6191793afd135595cdc025b569d67444d248bc51a1ba34dd4afe39510e0c60c
 
 COPY /build /srv
 
