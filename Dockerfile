@@ -1,4 +1,4 @@
-FROM ghcr.io/kartverket/caddy:2.11.9@sha256:c6191793afd135595cdc025b569d67444d248bc51a1ba34dd4afe39510e0c60c
+FROM dhi.io/caddy:2.11.9-debian13@sha256:ff8686142942093761eb53e2997bbec3145a693c599cc63f43f56c312b29948d
 
 COPY /build /srv
 
