@@ -185,7 +185,7 @@ importers:
         version: 11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2)
       '@kvib/react':
         specifier: ^4.3.3
-        version: 4.4.3(fce2c669f64b0d37fe157b615650a163)
+        version: 4.4.3(22c6a49afc37470fdd88fd737f4d2450)
       '@posthog/react':
         specifier: ^1.11.3
         version: 1.11.3(@types/react@18.3.3)(posthog-js@1.458.7(@types/react@18.3.3)(react@18.3.1))(react@18.3.1)
@@ -194,13 +194,13 @@ importers:
         version: 0.3.2(@babel/core@7.29.7(supports-color@10.2.2))(@babel/runtime@7.29.10)(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12))
       chakra-react-select:
         specifier: 4.7.6
-        version: 4.7.6(9c280dbd71f7f660c5cc4f872199794e)
+        version: 4.7.6(47bc269ec382b821db909989fab0e23d)
       date-fns:
         specifier: ^4.4.0
         version: 4.4.0
       framer-motion:
-        specifier: ^14.14.0
-        version: 14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        specifier: ^15.0.2
+        version: 15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       js-yaml:
         specifier: ^5.6.0
         version: 5.6.0
@@ -3159,8 +3159,8 @@ packages:
     resolution: {integrity: sha512-dKx12eRCVIzqCxFGplyFKJMPvLEWgmNtUrpTiJIR5u97zEhRG8ySrtboPHZXx7daLxQVrl643cTzbab2tkQjxg==}
     engines: {node: '>= 0.4'}
 
-  framer-motion@14.14.0:
-    resolution: {integrity: sha512-fidRX0VzkZdA9OovFiBSzJtt9/jLcJpna78Z+KCqQQZIWoIpN3tOhEXAhhAw/FObUUh+o3Y18yx1F4BP0mVJ8Q==}
+  framer-motion@15.0.2:
+    resolution: {integrity: sha512-/yY8W6Fkgno4UreORp3I/DzVa2IBCjMWEZ4/c0QdYApKpsBaVY1eRRVbLMh1DviJsZvl/hCDCkrjMGXec2dgsw==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
@@ -3768,11 +3768,11 @@ packages:
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
-  motion-dom@14.14.0:
-    resolution: {integrity: sha512-IAxcKhYkuQA2W0Tlx1AvVgImfqEoF3/t3IovbPQJlYkefmGsmrXjn967lMII5VmFmLpQEab4+ZkHo/ijJ4Esig==}
+  motion-dom@15.0.2:
+    resolution: {integrity: sha512-fFpgpfgrANJ7Xp+MY7USe//PCHPXMsWOq7udKFP0qhNLsv8+r/vTm3qTMQZL5NWKNtxBltDUNvIA2UZMFCql9g==}
 
-  motion-utils@14.7.0:
-    resolution: {integrity: sha512-woO0/Nb7ys75f94fjvQi/6leiHGvZUYkeHUPEZ3vxsV+9OpEVhkxp01x8MlRwX0zt31EqgXsKDAoBoJLC148Tw==}
+  motion-utils@15.0.0:
+    resolution: {integrity: sha512-n1UOgSR8ec3XouH9/QG9JCPYgnzzETEAYtbb1CzMHgm2n2hz+udAY30PzyecDOsSBd8Mh7ZdOq3VwyqQieAnFg==}
 
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
@@ -5158,7 +5158,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@chakra-ui/accordion@2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
+  '@chakra-ui/accordion@2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@chakra-ui/descendant': 3.1.0(react@18.3.1)
       '@chakra-ui/icon': 3.2.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
@@ -5167,8 +5167,8 @@ snapshots:
       '@chakra-ui/react-use-merge-refs': 2.1.0(react@18.3.1)
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1)
-      '@chakra-ui/transition': 2.1.0(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
-      framer-motion: 14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@chakra-ui/transition': 2.1.0(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      framer-motion: 15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
 
   '@chakra-ui/alert@2.2.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)':
@@ -5366,7 +5366,7 @@ snapshots:
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1)
       react: 18.3.1
 
-  '@chakra-ui/menu@2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
+  '@chakra-ui/menu@2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@chakra-ui/clickable': 2.1.0(react@18.3.1)
       '@chakra-ui/descendant': 3.1.0(react@18.3.1)
@@ -5383,11 +5383,11 @@ snapshots:
       '@chakra-ui/react-use-update-effect': 2.1.0(react@18.3.1)
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1)
-      '@chakra-ui/transition': 2.1.0(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
-      framer-motion: 14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@chakra-ui/transition': 2.1.0(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      framer-motion: 15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
 
-  '@chakra-ui/modal@2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(@types/react@18.3.3)(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@chakra-ui/modal@2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(@types/react@18.3.3)(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@chakra-ui/close-button': 2.1.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/focus-lock': 2.1.0(@types/react@18.3.3)(react@18.3.1)
@@ -5397,9 +5397,9 @@ snapshots:
       '@chakra-ui/react-use-merge-refs': 2.1.0(react@18.3.1)
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1)
-      '@chakra-ui/transition': 2.1.0(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@chakra-ui/transition': 2.1.0(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
       aria-hidden: 1.2.4
-      framer-motion: 14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      framer-motion: 15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       react-remove-scroll: 2.5.9(@types/react@18.3.3)(react@18.3.1)
@@ -5438,7 +5438,7 @@ snapshots:
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1)
       react: 18.3.1
 
-  '@chakra-ui/popover@2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
+  '@chakra-ui/popover@2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@chakra-ui/close-button': 2.1.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/lazy-utils': 2.0.5
@@ -5452,7 +5452,7 @@ snapshots:
       '@chakra-ui/react-use-merge-refs': 2.1.0(react@18.3.1)
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1)
-      framer-motion: 14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      framer-motion: 15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
 
   '@chakra-ui/popper@3.1.0(react@18.3.1)':
@@ -5605,9 +5605,9 @@ snapshots:
       '@chakra-ui/utils': 2.0.15
       react: 18.3.1
 
-  '@chakra-ui/react@2.8.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@chakra-ui/react@2.8.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@chakra-ui/accordion': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@chakra-ui/accordion': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/alert': 2.2.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/avatar': 2.3.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/breadcrumb': 2.2.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
@@ -5628,11 +5628,11 @@ snapshots:
       '@chakra-ui/layout': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/live-region': 2.1.0(react@18.3.1)
       '@chakra-ui/media-query': 3.3.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
-      '@chakra-ui/menu': 2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
-      '@chakra-ui/modal': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(@types/react@18.3.3)(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@chakra-ui/menu': 2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@chakra-ui/modal': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(@types/react@18.3.3)(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@chakra-ui/number-input': 2.1.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/pin-input': 2.1.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
-      '@chakra-ui/popover': 2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@chakra-ui/popover': 2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/popper': 3.1.0(react@18.3.1)
       '@chakra-ui/portal': 2.1.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@chakra-ui/progress': 2.2.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
@@ -5647,7 +5647,7 @@ snapshots:
       '@chakra-ui/stat': 2.1.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/stepper': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/styled-system': 2.9.2
-      '@chakra-ui/switch': 2.1.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@chakra-ui/switch': 2.1.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1)
       '@chakra-ui/table': 2.1.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/tabs': 3.0.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
@@ -5655,14 +5655,14 @@ snapshots:
       '@chakra-ui/textarea': 2.1.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/theme': 3.3.1(@chakra-ui/styled-system@2.9.2)
       '@chakra-ui/theme-utils': 2.0.21
-      '@chakra-ui/toast': 7.0.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@chakra-ui/tooltip': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@chakra-ui/transition': 2.1.0(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@chakra-ui/toast': 7.0.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@chakra-ui/tooltip': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@chakra-ui/transition': 2.1.0(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/utils': 2.0.15
       '@chakra-ui/visually-hidden': 2.2.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@emotion/react': 11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2)
       '@emotion/styled': 11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2)
-      framer-motion: 14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      framer-motion: 15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
     transitivePeerDependencies:
@@ -5733,12 +5733,12 @@ snapshots:
       csstype: 3.2.3
       lodash.mergewith: 4.6.2
 
-  '@chakra-ui/switch@2.1.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
+  '@chakra-ui/switch@2.1.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@chakra-ui/checkbox': 2.3.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1)
-      framer-motion: 14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      framer-motion: 15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
 
   '@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1)':
@@ -5810,7 +5810,7 @@ snapshots:
       '@chakra-ui/styled-system': 2.9.2
       '@chakra-ui/theme-tools': 2.1.2(@chakra-ui/styled-system@2.9.2)
 
-  '@chakra-ui/toast@7.0.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@chakra-ui/toast@7.0.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@chakra-ui/alert': 2.2.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/close-button': 2.1.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
@@ -5822,11 +5822,11 @@ snapshots:
       '@chakra-ui/styled-system': 2.9.2
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1)
       '@chakra-ui/theme': 3.3.1(@chakra-ui/styled-system@2.9.2)
-      framer-motion: 14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      framer-motion: 15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
-  '@chakra-ui/tooltip@2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@chakra-ui/tooltip@2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@chakra-ui/dom-utils': 2.1.0
       '@chakra-ui/popper': 3.1.0(react@18.3.1)
@@ -5837,14 +5837,14 @@ snapshots:
       '@chakra-ui/react-use-merge-refs': 2.1.0(react@18.3.1)
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1)
-      framer-motion: 14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      framer-motion: 15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
-  '@chakra-ui/transition@2.1.0(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
+  '@chakra-ui/transition@2.1.0(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@chakra-ui/shared-utils': 2.0.5
-      framer-motion: 14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      framer-motion: 15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
 
   '@chakra-ui/utils@2.0.15':
@@ -6264,14 +6264,14 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@kvib/react@4.4.3(fce2c669f64b0d37fe157b615650a163)':
+  '@kvib/react@4.4.3(22c6a49afc37470fdd88fd737f4d2450)':
     dependencies:
-      '@chakra-ui/react': 2.8.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@chakra-ui/react': 2.8.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@chakra-ui/skip-nav': 2.1.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@emotion/react': 11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2)
       '@emotion/styled': 11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2)
       '@fontsource/mulish': 5.0.17
-      chakra-react-select: 4.7.6(9c280dbd71f7f660c5cc4f872199794e)
+      chakra-react-select: 4.7.6(47bc269ec382b821db909989fab0e23d)
       date-fns: 3.6.0
       material-symbols: 0.17.4
       react: 18.3.1
@@ -7855,13 +7855,13 @@ snapshots:
 
   chai@6.3.0: {}
 
-  chakra-react-select@4.7.6(9c280dbd71f7f660c5cc4f872199794e):
+  chakra-react-select@4.7.6(47bc269ec382b821db909989fab0e23d):
     dependencies:
       '@chakra-ui/form-control': 2.2.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/icon': 3.2.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/layout': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/media-query': 3.3.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
-      '@chakra-ui/menu': 2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@chakra-ui/menu': 2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/spinner': 2.1.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1))(react@18.3.1)
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@emotion/styled@11.11.0(@emotion/react@11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2))(react@18.3.1)
       '@emotion/react': 11.14.0(@types/react@18.3.3)(react@18.3.1)(supports-color@10.2.2)
@@ -8571,11 +8571,10 @@ snapshots:
     dependencies:
       is-callable: 1.2.7
 
-  framer-motion@14.14.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  framer-motion@15.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
-      motion-dom: 14.14.0
-      motion-utils: 14.7.0
-      tslib: 2.8.1
+      motion-dom: 15.0.2
+      motion-utils: 15.0.0
     optionalDependencies:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
@@ -9140,11 +9139,11 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  motion-dom@14.14.0:
+  motion-dom@15.0.2:
     dependencies:
-      motion-utils: 14.7.0
+      motion-utils: 15.0.0
 
-  motion-utils@14.7.0: {}
+  motion-utils@15.0.0: {}
 
   ms@2.1.3: {}
 
