@@ -1,4 +1,4 @@
-FROM dhi.io/caddy:2.11.9-debian13@sha256:c8de33b600c58af4695b8192b72a0edaa2a3728fa949c578471e0b28dd3ce6fe
+FROM dhi.io/caddy:2.11.9-debian13@sha256:30e5d672d8445178f6781ea16521bafaf672c40119bd866b22372c977441794a
 
 COPY /build /srv
 
